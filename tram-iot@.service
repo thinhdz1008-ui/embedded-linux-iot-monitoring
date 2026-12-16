@@ -1,0 +1,16 @@
+[Unit]
+Description=Tram IoT (%i)
+
+[Service]
+User=tram-iot
+SupplementaryGroups=i2c
+StateDirectory=tram-iot
+WorkingDirectory=/var/lib/tram-iot
+Environment=XDG_CONFIG_HOME=/etc/tram-iot
+EnvironmentFile=/etc/tram-iot/station.env
+ExecStart=/usr/bin/python3 /opt/tram-iot/station.py %i --host ${BROKER} --address ${SHT31_ADDRESS}
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

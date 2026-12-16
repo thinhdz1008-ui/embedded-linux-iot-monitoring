@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+/sht31
+*.o
+*.db
+*.db-*
+*.sqlite*
+*.env
+.env*
+mosquitto_pub
+mosquitto_sub
+*.passwd
+*.zip
