@@ -6,7 +6,22 @@ Pi đọc cảm biến SHT31-D mỗi 10 giây, ghi mẫu vào SQLite và chuyể
 
 [Hướng dẫn cài đặt](SETUP.md) · [Kết quả và cách kiểm thử](TESTS.md) · [Theo dõi một mẫu trong mã nguồn](CODE.md)
 
+## Dashboard và lịch sử đo
+
+![Biểu đồ nhiệt độ và độ ẩm trong 15 phút trên Raspberry Pi 3B](./image(20261216-134425).webp)
+
+Lúc 20:44:08, dashboard hiển thị 22,44 °C và 75,03 %RH. Hai giá trị này khớp với mẫu 223 trong bảng bên dưới. Mẫu 224 được ghi sau 10 giây.
+
+<details>
+<summary>Xem bảng số đo từ ID 219 đến 224</summary>
+
+![Bảng sáu mẫu nhiệt độ và độ ẩm, cách nhau 10 giây](./image(20261216-134436).webp)
+
+</details>
+
 ## Ví dụ cảnh báo trên dashboard
+
+![Cảnh báo khi nhiệt độ vượt 20 °C và độ ẩm vượt 70 %RH](./image(20261216-134851).webp)
 
 Ở lần kiểm thử lúc 20:48:38 ngày 16/12/2026 (UTC+7), trình duyệt hiển thị hai cảnh báo cùng lúc. Các ngưỡng dưới đây được đặt tạm để kiểm tra giao diện.
 
